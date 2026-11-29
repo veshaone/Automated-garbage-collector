@@ -58,6 +58,21 @@ Step-by-Step Working
 Conclusion
 
 The system combines obstacle detection, sensor-based movement, and a motorized brush mechanism to help automate the collection of small waste materials.
+flowchart TD
+    A([Start]) --> B[Initialize ESP32, Sensors and Motors]
+    B --> C[Read Ultrasonic Sensor]
+    C --> D{Distance <= 20 cm?}
+    D -- Yes --> E[Stop Robot]
+    E --> F[Turn LED ON]
+    F --> C
+    D -- No --> G[Turn LED OFF]
+    G --> H[Read IR Sensor]
+    H --> I{IR Output LOW?}
+    I -- Yes --> J[Move Forward]
+    J --> K[Turn Brush Motors ON]
+    K --> C
+    I -- No --> L[Stop Robot]
+    L --> C
 
 ✨ Features
 
@@ -123,3 +138,20 @@ For detailed hardware pin connections, see [components.md](components.md).
 ## Circuit Diagram
 
 ![Automated Garbage Collector Circuit Diagram](circuitconnectiondiagram.jpeg)
+cat <<'EOF' >> README.md
+
+## Team Details
+
+**Project Name:** Automated Garbage Collector
+
+**Team Members:**
+1. Name: ___Lalita sharma_______________
+2. Name: ____Rohit Shrivas______________
+
+**Faculty Guide:** __Prof. Anuj lodhi________________
+
+**Department:** B.Tech – Internet of Things (IoT)
+
+**College:** Madhav Institute of Technology and Science, Gwalior
+
+EOF
