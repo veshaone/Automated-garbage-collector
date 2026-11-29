@@ -61,7 +61,16 @@ Automated-garbage-collector/
 ├── images/
 ├── components.md
 └── README.md
+## Arduino Code Files
 
+1. garbage-collector.ino
+   Main robot operating code.
+
+2. motor-test.ino
+   Testing of four wheel motors.
+
+3. sensor-test.ino
+   Testing of ultrasonic and IR sensors.
 📸 Project Images
 
 ### Complete Robot
