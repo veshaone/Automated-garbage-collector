@@ -65,14 +65,14 @@ Automated-garbage-collector/
 📸 Project Images
 
 ### Complete Robot
-![Automated Garbage Collector](WhatsApp Image 2026-11-29 at 10.12.50 PM.jpeg)
+![Robot](images/WhatsApp%20Image%202026-11-29%20at%2010.12.50%20PM.jpeg)
 
 ### Hardware and Circuit Connections
-![Hardware Connections](WhatsApp Image 2026-11-29 at 10.12.51 PM (1).jpeg)
+![Hardware](images/WhatsApp%20Image%202026-11-29%20at%2010.12.51%20PM%20(1).jpeg)
 
 ### Working Model
-![Working Model](WhatsApp Image 2026-11-29 at 10.12.51 PM.jpeg)
-🚀 Future Scope
+![Working Model](images/WhatsApp%20Image%202026-11-29%20at%2010.12.51%20PM.jpeg)
+Future scope:
 
 - Smart waste classification
 - Improved obstacle avoidance
