@@ -33,6 +33,31 @@ The Automated Garbage Collector is an IoT-based robotic system designed to detec
 3. ESP32 processes the sensor data.
 4. The motor driver controls the movement of the robot.
 5. The brush mechanism helps collect the waste.
+Working Principle
+
+The Automated Garbage Collector is designed to collect small waste materials from the floor using a motorized brush mechanism.
+
+The system uses an ESP32 microcontroller, an ultrasonic sensor, an IR sensor, an L298N motor driver, wheel motors, and brush motors.
+
+Step-by-Step Working
+
+1. System Initialization: When the robot is powered ON, the ESP32 initializes the sensors, motor driver, and LED.
+
+2. Obstacle Detection: The ultrasonic sensor continuously measures the distance between the robot and nearby obstacles.
+
+3. Obstacle Handling: If an obstacle is detected within the predefined distance of 20 cm, the robot stops and the LED turns ON.
+
+4. Path Detection: If no obstacle is detected, the ESP32 checks the IR sensor output.
+
+5. Robot Movement: When the IR sensor output is LOW, the robot moves forward and the brush mechanism operates.
+
+6. Waste Collection: The rotating brushes sweep small waste materials from the floor toward the collection area.
+
+7. Stopping Condition: If the IR sensor output is HIGH, the robot stops.
+
+Conclusion
+
+The system combines obstacle detection, sensor-based movement, and a motorized brush mechanism to help automate the collection of small waste materials.
 
 ✨ Features
 
