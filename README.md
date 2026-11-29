@@ -92,3 +92,6 @@ Future scope:
 👩‍💻 Project Status
 
 Hardware prototype and software development in progress.
+## Circuit Connection Table
+
+For detailed hardware pin connections, see [components.md](components.md).
