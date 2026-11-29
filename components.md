@@ -17,3 +17,36 @@ Project Platform
 
 - Arduino IDE
 - ESP32 Development Board
+@'
+
+## Circuit Connections
+
+### ESP32 to L298N Motor Driver
+
+| ESP32 GPIO | L298N Pin |
+|---|---|
+| GPIO 26 | IN1 |
+| GPIO 27 | IN2 |
+| GPIO 14 | IN3 |
+| GPIO 32 | IN4 |
+
+### ESP32 to Sensors
+
+| ESP32 GPIO | Sensor Pin |
+|---|---|
+| GPIO 5 | Ultrasonic TRIG |
+| GPIO 18 | Ultrasonic ECHO |
+| GPIO 33 | IR Sensor OUT |
+| GPIO 15 | LED |
+
+### ESP32 to TB6612FNG
+
+| ESP32 GPIO | TB6612FNG Pin |
+|---|---|
+| Not specified | STBY |
+| Not specified | AIN1 |
+| Not specified | AIN2 |
+| Not specified | PWMA |
+| Not specified | BIN1 |
+| Not specified | BIN2 |
+| Not specified | PWMB |
