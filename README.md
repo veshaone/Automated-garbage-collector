@@ -97,4 +97,4 @@ Hardware prototype and software development in progress.
 For detailed hardware pin connections, see [components.md](components.md).
 ## Circuit Diagram
 
-![Automated Garbage Collector Circuit Diagram](circuit/circuitconnectiondiagram.jpeg)
+![Automated Garbage Collector Circuit Diagram](circuitconnectiondiagram.jpeg)
