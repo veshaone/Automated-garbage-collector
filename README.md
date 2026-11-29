@@ -64,8 +64,14 @@ Automated-garbage-collector/
 
 📸 Project Images
 
-Project images and circuit diagrams will be added here.
+### Complete Robot
+![Automated Garbage Collector](WhatsApp Image 2026-11-29 at 10.12.50 PM)
 
+### Hardware and Circuit Connections
+![Hardware Connections](WhatsApp Image 2026-11-29 at 10.12.51 PM (1))
+
+### Working Model
+![Working Model](WhatsApp Image 2026-11-29 at 10.12.51 PM)
 🚀 Future Scope
 
 - Smart waste classification
